@@ -1,1 +1,4 @@
 'The quality of a learning system depends on the quality of data.' >>> Good phrase to insert in the report (from the book)
+
+
+Different features Units must be normalized
